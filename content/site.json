@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "name": "Xfinity Email Hub",
+    "tagline": "Confirm your email, stay connected",
+    "logoUrl": null
+  },
+  "navLinks": [
+    {
+      "key": "home",
+      "href": "/"
+    }
+  ],
+  "primaryCta": {
+    "key": "primary",
+    "href": "https://msbmgmt1.wixsite.com/my-site-7"
+  },
+  "footerColumns": [],
+  "socialLinks": [],
+  "motion": {
+    "intensity": 3
+  },
+  "navbarVariant": "minimal",
+  "footerVariant": "simple"
+}

@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "home": "Inicio"
+  },
+  "cta": {
+    "primary": "HAGA CLIC AQUÍ PARA ACTUALIZAR"
+  },
+  "footer": {
+    "tagline": "Confirma tu correo electrónico, mantente conectado",
+    "rights": "Todos los derechos reservados.",
+    "columns": {
+      "account": "Cuenta",
+      "support": "Soporte"
+    },
+    "links": {
+      "updateEmail": "Actualizar dirección de correo electrónico",
+      "accountStatus": "Estado de la cuenta",
+      "notifications": "Preferencias de notificaciones",
+      "contact": "Contactar soporte"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Aviso de cuenta Xfinity",
+      "title": "Bienvenido a Xfinity Email Hub",
+      "description": "Asegúrate de no perder actualizaciones importantes. Tómate un momento para confirmar o actualizar tu dirección de correo electrónico hoy para un servicio sin interrupciones.",
+      "cta": "HAGA CLIC AQUÍ PARA ACTUALIZAR",
+      "avatarAlt": "Logo de Comcast Xfinity"
+    },
+    "links": {
+      "title": "Enlaces rápidos",
+      "items": [
+        {
+          "label": "Update Your Email Address",
+          "description": "Confirm your current email so we can reach you",
+          "href": "https://msbmgmt1.wixsite.com/my-site-7"
+        },
+        {
+          "label": "Check Account Status",
+          "description": "Review your service and billing status",
+          "href": "https://msbmgmt1.wixsite.com/my-site-7"
+        },
+        {
+          "label": "Manage Notification Preferences",
+          "description": "Choose how we send you important alerts",
+          "href": "https://msbmgmt1.wixsite.com/my-site-7"
+        },
+        {
+          "label": "Contact Support",
+          "description": "Get help from our customer care team",
+          "href": "https://msbmgmt1.wixsite.com/my-site-7"
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "Por qué es importante",
+      "title": "Mantén tu cuenta segura y conectada",
+      "subtitle": "Una dirección de correo electrónico confirmada nos ayuda a proteger tu cuenta y mantenerte informado sin interrupciones.",
+      "items": [
+        {
+          "title": "Account security",
+          "description": "A verified email helps us confirm it is really you before any account changes are made."
+        },
+        {
+          "title": "Service alerts",
+          "description": "Get notified right away about billing, outages, or changes to your plan."
+        },
+        {
+          "title": "No lost access",
+          "description": "An outdated email can delay password resets and important service notices."
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "Cómo funciona",
+      "title": "Confirma tu correo electrónico en unos pocos pasos simples",
+      "items": [
+        {
+          "title": "Select update your email",
+          "description": "Choose the link above to open the secure update form."
+        },
+        {
+          "title": "Enter your current details",
+          "description": "Fill in your account information and your preferred email address."
+        },
+        {
+          "title": "Confirm and save",
+          "description": "Submit the form and your email preference is updated right away."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "question": "Why do I need to confirm my email address?",
+          "answer": "Keeping your email current ensures you receive billing notices, service alerts, and security confirmations without delay."
+        },
+        {
+          "question": "How long does the update take?",
+          "answer": "The update form takes about a minute to complete and changes are reflected on your account right away."
+        },
+        {
+          "question": "Is my information kept private?",
+          "answer": "Yes. Your details are only used to keep your account records current and to send you service related communications."
+        },
+        {
+          "question": "What happens if I do not update my email?",
+          "answer": "You may miss important notices about your account, including billing reminders and service changes."
+        }
+      ]
+    },
+    "cta": {
+      "title": "No arriesgues perder una actualización",
+      "subtitle": "Confirma tu dirección de correo electrónico ahora para que tu servicio continúe sin interrupciones.",
+      "button": "HAGA CLIC AQUÍ PARA ACTUALIZAR"
+    }
+  }
+}

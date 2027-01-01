@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "home": "Home"
+  },
+  "cta": {
+    "primary": "CLICK HERE TO UPDATE"
+  },
+  "footer": {
+    "tagline": "Confirm your email, stay connected",
+    "rights": "All rights reserved.",
+    "columns": {
+      "account": "Account",
+      "support": "Support"
+    },
+    "links": {
+      "updateEmail": "Update Email Address",
+      "accountStatus": "Account Status",
+      "notifications": "Notification Preferences",
+      "contact": "Contact Support"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Xfinity Account Notice",
+      "title": "Welcome to Xfinity Email Hub",
+      "description": "Ensure you never miss important updates. Take a moment to confirm or update your email address today for uninterrupted service.",
+      "cta": "CLICK HERE TO UPDATE",
+      "avatarAlt": "Comcast Xfinity logo"
+    },
+    "links": {
+      "title": "Quick links",
+      "items": [
+        {
+          "label": "Update Your Email Address",
+          "description": "Confirm your current email so we can reach you",
+          "href": "https://msbmgmt1.wixsite.com/my-site-7"
+        },
+        {
+          "label": "Check Account Status",
+          "description": "Review your service and billing status",
+          "href": "https://msbmgmt1.wixsite.com/my-site-7"
+        },
+        {
+          "label": "Manage Notification Preferences",
+          "description": "Choose how we send you important alerts",
+          "href": "https://msbmgmt1.wixsite.com/my-site-7"
+        },
+        {
+          "label": "Contact Support",
+          "description": "Get help from our customer care team",
+          "href": "https://msbmgmt1.wixsite.com/my-site-7"
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "Why it matters",
+      "title": "Keep your account safe and connected",
+      "subtitle": "A confirmed email address helps us protect your account and keep you informed without interruption.",
+      "items": [
+        {
+          "title": "Account security",
+          "description": "A verified email helps us confirm it is really you before any account changes are made."
+        },
+        {
+          "title": "Service alerts",
+          "description": "Get notified right away about billing, outages, or changes to your plan."
+        },
+        {
+          "title": "No lost access",
+          "description": "An outdated email can delay password resets and important service notices."
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "How it works",
+      "title": "Confirm your email in a few simple steps",
+      "items": [
+        {
+          "title": "Select update your email",
+          "description": "Choose the link above to open the secure update form."
+        },
+        {
+          "title": "Enter your current details",
+          "description": "Fill in your account information and your preferred email address."
+        },
+        {
+          "title": "Confirm and save",
+          "description": "Submit the form and your email preference is updated right away."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Common questions",
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Why do I need to confirm my email address?",
+          "answer": "Keeping your email current ensures you receive billing notices, service alerts, and security confirmations without delay."
+        },
+        {
+          "question": "How long does the update take?",
+          "answer": "The update form takes about a minute to complete and changes are reflected on your account right away."
+        },
+        {
+          "question": "Is my information kept private?",
+          "answer": "Yes. Your details are only used to keep your account records current and to send you service related communications."
+        },
+        {
+          "question": "What happens if I do not update my email?",
+          "answer": "You may miss important notices about your account, including billing reminders and service changes."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Do not risk missing an update",
+      "subtitle": "Confirm your email address now so your service continues without interruption.",
+      "button": "CLICK HERE TO UPDATE"
+    }
+  }
+}
